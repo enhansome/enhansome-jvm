@@ -46,7 +46,7 @@
             "open_issues": 106,
             "owner": "giltene",
             "repo": "wrk2",
-            "stars": 4642,
+            "stars": 4643,
             "topics": []
           },
           "first_seen": "2026-08-28T04:31:36.004Z"
@@ -170,7 +170,7 @@
             "id": 7508411,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T15:53:24Z",
+            "last_commit": "2026-11-28T21:05:06Z",
             "open_issues": 11,
             "owner": "ReactiveX",
             "repo": "RxJava",
@@ -196,11 +196,11 @@
             "id": 20773773,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:16:37Z",
-            "open_issues": 2170,
+            "last_commit": "2026-11-28T20:05:08Z",
+            "open_issues": 2178,
             "owner": "bazelbuild",
             "repo": "bazel",
-            "stars": 26154,
+            "stars": 26152,
             "topics": [
               "bazel",
               "build",
@@ -226,11 +226,11 @@
             "id": 27954927,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:40:05Z",
+            "last_commit": "2026-11-28T19:49:01Z",
             "open_issues": 1,
             "owner": "ben-manes",
             "repo": "caffeine",
-            "stars": 17960,
+            "stars": 17961,
             "topics": []
           },
           "first_seen": "2026-08-28T04:31:36.004Z"
@@ -247,7 +247,7 @@
             "id": 17812502,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T03:51:08Z",
+            "last_commit": "2026-11-28T03:45:34Z",
             "open_issues": 112,
             "owner": "lysine-dev",
             "repo": "okio",
@@ -389,7 +389,7 @@
             "open_issues": 88,
             "owner": "RoaringBitmap",
             "repo": "RoaringBitmap",
-            "stars": 3962,
+            "stars": 3961,
             "topics": [
               "bitset",
               "druid",
@@ -414,8 +414,8 @@
             "id": 10437688,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T22:15:06Z",
-            "open_issues": 80,
+            "last_commit": "2026-11-28T18:54:46Z",
+            "open_issues": 82,
             "owner": "OpenHFT",
             "repo": "Chronicle-Queue",
             "stars": 3857,
@@ -473,7 +473,7 @@
             "open_issues": 7,
             "owner": "aeron-io",
             "repo": "agrona",
-            "stars": 3272,
+            "stars": 3271,
             "topics": [
               "java",
               "performance"
@@ -497,7 +497,7 @@
             "open_issues": 38,
             "owner": "OpenHFT",
             "repo": "Chronicle-Map",
-            "stars": 2995,
+            "stars": 2996,
             "topics": []
           },
           "first_seen": "2026-08-28T04:31:36.004Z"
@@ -548,7 +548,7 @@
             "language": "Java",
             "license": null,
             "last_commit": "2026-11-17T04:28:43Z",
-            "open_issues": 179,
+            "open_issues": 180,
             "owner": "eclipse-collections",
             "repo": "eclipse-collections",
             "stars": 2663,
@@ -763,10 +763,10 @@
             "language": "Java",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-12T18:17:11Z",
-            "open_issues": 36,
+            "open_issues": 37,
             "owner": "ngs-doo",
             "repo": "dsl-json",
-            "stars": 1073,
+            "stars": 1072,
             "topics": [
               "android",
               "high-performance",
@@ -794,7 +794,7 @@
             "open_issues": 1,
             "owner": "carrotsearch",
             "repo": "hppc",
-            "stars": 1058,
+            "stars": 1057,
             "topics": []
           },
           "first_seen": "2026-08-28T04:31:36.004Z"
@@ -1594,11 +1594,11 @@
             "id": 49662222,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T02:40:58Z",
-            "open_issues": 979,
+            "last_commit": "2026-11-29T01:40:01Z",
+            "open_issues": 968,
             "owner": "oracle",
             "repo": "graal",
-            "stars": 21767,
+            "stars": 21766,
             "topics": [
               "aot",
               "compiler",
@@ -1624,7 +1624,7 @@
             "open_issues": 140,
             "owner": "square",
             "repo": "javapoet",
-            "stars": 10823,
+            "stars": 10822,
             "topics": []
           },
           "first_seen": "2026-08-28T04:31:36.004Z"
@@ -1666,7 +1666,7 @@
             "open_issues": 490,
             "owner": "google",
             "repo": "error-prone",
-            "stars": 7280,
+            "stars": 7281,
             "topics": [
               "java",
               "static-analysis"
@@ -1687,10 +1687,10 @@
             "language": "Java",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T22:40:16Z",
-            "open_issues": 457,
+            "open_issues": 458,
             "owner": "javaparser",
             "repo": "javaparser",
-            "stars": 6179,
+            "stars": 6178,
             "topics": [
               "abstract-syntax-tree",
               "ast",
@@ -1720,7 +1720,7 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T19:16:42Z",
-            "open_issues": 194,
+            "open_issues": 196,
             "owner": "konsoletyper",
             "repo": "teavm",
             "stars": 3150,
@@ -1839,7 +1839,7 @@
             "open_issues": 18,
             "owner": "derive4j",
             "repo": "derive4j",
-            "stars": 577,
+            "stars": 576,
             "topics": [
               "algebra",
               "algebraic-data-types",
@@ -2092,11 +2092,11 @@
             "id": 5152285,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:46:50Z",
-            "open_issues": 130,
+            "last_commit": "2026-11-28T17:11:29Z",
+            "open_issues": 128,
             "owner": "lysine-dev",
             "repo": "okhttp",
-            "stars": 47123,
+            "stars": 47124,
             "topics": [
               "android",
               "graalvm",
@@ -2122,7 +2122,7 @@
             "open_issues": 341,
             "owner": "probelabs",
             "repo": "goreplay",
-            "stars": 19331,
+            "stars": 19333,
             "topics": [
               "devops",
               "go",
@@ -2173,11 +2173,11 @@
             "id": 16621659,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T20:43:56Z",
-            "open_issues": 17,
+            "last_commit": "2026-11-28T16:59:28Z",
+            "open_issues": 18,
             "owner": "aeron-io",
             "repo": "aeron",
-            "stars": 8980,
+            "stars": 8982,
             "topics": [
               "c",
               "c-plus-plus",
@@ -2205,7 +2205,7 @@
             "open_issues": 43,
             "owner": "Netflix",
             "repo": "SimianArmy",
-            "stars": 7973,
+            "stars": 7972,
             "topics": []
           },
           "first_seen": "2026-08-28T04:31:36.004Z"
@@ -2223,10 +2223,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T07:39:48Z",
-            "open_issues": 723,
+            "open_issues": 726,
             "owner": "line",
             "repo": "armeria",
-            "stars": 5154,
+            "stars": 5153,
             "topics": [
               "gateway",
               "grpc",
@@ -2622,7 +2622,7 @@
             "open_issues": 56,
             "owner": "brendangregg",
             "repo": "perf-tools",
-            "stars": 10490,
+            "stars": 10491,
             "topics": []
           },
           "first_seen": "2026-08-28T04:31:36.004Z"
@@ -2643,7 +2643,7 @@
             "open_issues": 98,
             "owner": "RRZE-HPC",
             "repo": "likwid",
-            "stars": 1966,
+            "stars": 1967,
             "topics": [
               "amd-gpu",
               "armv8",
@@ -2711,7 +2711,7 @@
             "open_issues": 136,
             "owner": "square",
             "repo": "leakcanary",
-            "stars": 30011,
+            "stars": 30013,
             "topics": [
               "android",
               "java",
@@ -2743,7 +2743,7 @@
             "open_issues": 176,
             "owner": "openzipkin",
             "repo": "zipkin",
-            "stars": 17479,
+            "stars": 17481,
             "topics": [
               "distributed-tracing",
               "observability",
@@ -2791,7 +2791,7 @@
             "open_issues": 4,
             "owner": "btraceio",
             "repo": "btrace",
-            "stars": 5995,
+            "stars": 5993,
             "topics": [
               "btrace",
               "bytecode-instrumentation",
@@ -3219,7 +3219,7 @@
             "open_issues": 13,
             "owner": "zalando",
             "repo": "opentracing-toolbox",
-            "stars": 180,
+            "stars": 179,
             "topics": [
               "http",
               "http-headers",
@@ -3397,8 +3397,8 @@
             "id": 14561598,
             "language": "Java",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-27T17:47:38Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-28T19:48:41Z",
+            "open_issues": 26,
             "owner": "HotswapProjects",
             "repo": "HotswapAgent",
             "stars": 2634,
@@ -3539,7 +3539,7 @@
             "language": "Java",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T13:54:03Z",
-            "open_issues": 3430,
+            "open_issues": 3431,
             "owner": "eclipse-openj9",
             "repo": "openj9",
             "stars": 3550,
@@ -3571,11 +3571,11 @@
             "id": 32973467,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T01:34:14Z",
-            "open_issues": 277,
+            "last_commit": "2026-11-29T01:39:34Z",
+            "open_issues": 279,
             "owner": "codenameone",
             "repo": "CodenameOne",
-            "stars": 1956,
+            "stars": 1957,
             "topics": [
               "android",
               "aot",
@@ -3683,7 +3683,7 @@
                 "open_issues": 6,
                 "owner": "aphyr",
                 "repo": "distsys-class",
-                "stars": 10407,
+                "stars": 10408,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:31:36.004Z"
@@ -3719,7 +3719,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:57:46.112Z",
+    "last_updated": "2026-11-29T01:40:51.366Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome loosely performance related JVM stuff. Inspired by awesome-python.",
